@@ -244,3 +244,8 @@ Checks responsive image configurations and motion assets:
   - Three.js 0.169.0 (`assets/vendor/three.module.js`) - MIT License.
   - GSAP & ScrollTrigger 3.13.0 (`assets/vendor/gsap.min.js`, `ScrollTrigger.min.js`) - GreenSock License.
 - **Artwork & Images**: Original artwork images preserved byte-for-byte in `assets/images/`. For detailed provenance records, see [`assets/ASSETS.md`](assets/ASSETS.md).
+
+<!-- github-daily-pipeline -->
+## Daily maintenance
+
+README verified by the daily repository maintenance pipeline on 2026-12-02.
